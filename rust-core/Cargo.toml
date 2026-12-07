@@ -1,0 +1,15 @@
+[package]
+name = "myanglish_core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "myanglish_core"
+crate-type = ["cdylib", "staticlib", "lib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi-bindgen.rs"
+
+[dependencies]
+uniffi = { version = "0.28", features = ["cli"] }

@@ -1,0 +1,10 @@
+Third-Party Lexicon Data Licenses
+
+1. ye-kyaw-thu/myWord & ye-kyaw-thu/oppaWord
+   - Source: https://github.com/ye-kyaw-thu/myWord (dict_ver1/unigram-word.txt, bigram-word.txt)
+             https://github.com/ye-kyaw-thu/oppaWord (data/myMono.freq)
+   - License: MIT License
+
+2. ICU Burmese Dictionary (burmesedict.txt)
+   - Source: ICU release-78.1 (icu4c/source/data/brkitr/dictionaries/burmesedict.txt)
+   - License: Unicode License V3 (SPDX: Unicode-3.0) & BSD-3-Clause (LeRoy Benjamin Sharon / kanyawtech)
