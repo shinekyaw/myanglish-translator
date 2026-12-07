@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+*.iml
+.idea/
+
+# Rust
+rust-core/target/
+**/*.rs.bk
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+*.keystore
+*.jks
