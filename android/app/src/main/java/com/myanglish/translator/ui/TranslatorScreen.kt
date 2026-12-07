@@ -2,6 +2,8 @@ package com.myanglish.translator.ui
 
 import android.content.Intent
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -74,6 +76,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import com.myanglish.translator.R
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -140,16 +144,27 @@ fun TranslatorApp(viewModel: TranslatorViewModel) {
         topBar = {
             TopAppBar(
                 title = {
-                    Column {
-                        Text(
-                            text = "Myanglish Translator",
-                            style = MaterialTheme.typography.titleLarge,
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Image(
+                            painter = painterResource(
+                                if (isSystemInDarkTheme()) R.drawable.ic_logo_symbol_white
+                                else R.drawable.ic_logo_symbol
+                            ),
+                            contentDescription = null,
+                            modifier = Modifier.size(36.dp),
                         )
-                        Text(
-                            text = "Myanglish ↔ မြန်မာ · 100% Offline",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
+                        Spacer(Modifier.width(12.dp))
+                        Column {
+                            Text(
+                                text = "Myanglish Translator",
+                                style = MaterialTheme.typography.titleLarge,
+                            )
+                            Text(
+                                text = "Myanglish ↔ မြန်မာ · 100% Offline",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
                     }
                 },
                 actions = {

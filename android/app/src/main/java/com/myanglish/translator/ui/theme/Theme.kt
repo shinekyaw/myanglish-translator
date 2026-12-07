@@ -15,10 +15,10 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-val JadePrimary = Color(0xFF0F6B5E)
+val JadePrimary = Color(0xFF006A60) // Myanglish Teal (brand)
 val JadeOnPrimary = Color(0xFFFFFFFF)
-val JadeContainer = Color(0xFFC8EFE6)
-val JadeOnContainer = Color(0xFF00201B)
+val JadeContainer = Color(0xFF9CF2E4) // Mint (brand)
+val JadeOnContainer = Color(0xFF00201C) // Deep Ink (brand)
 
 val AmberSecondary = Color(0xFFB86E00)
 val AmberContainer = Color(0xFFFFE0B2)
