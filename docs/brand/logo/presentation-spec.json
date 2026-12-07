@@ -1,0 +1,36 @@
+{
+  "brand": "Myanglish Translator",
+  "tagline": "Myanglish ↔ မြန်မာ, 100% offline",
+  "brief": "An offline Android app that translates Myanglish (romanised Burmese) to Myanmar script and back. It is the sister app of Myanglish Keyboard and must clearly belong to the same family, while reading as a translator at a glance.",
+  "adjectives": ["friendly", "two-way", "familiar", "trustworthy"],
+  "criteria": "Success: instantly reads as a translator, carries the Myanglish Keyboard mark, works at 16 px and in one colour, and stays distinct from other translator icons by its letters and colours.",
+  "industry": "consumer-app",
+  "nav": ["Translate", "History", "Download"],
+  "brand_color": "#006A60",
+  "greyscale": false,
+  "designer": "Myanglish",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Two cards",
+      "symbol": "translator-symbol.svg",
+      "lockup": "translator-horizontal.svg",
+      "symbol_on_tile": "translator-symbol-white.svg",
+      "lockup_on_dark": "translator-horizontal-white.svg",
+      "tile_color": "#006A60",
+      "idea": "A plain Latin m card (Myanglish in) hands over to the Myanglish Keyboard looped-m card (Myanmar out).",
+      "rationale": [
+        "Uses the familiar translator layout of two overlapping cards, with Myanglish's own letters",
+        "The front card is the keyboard logo itself, so the two apps are visibly one family",
+        "Same 30-unit rounded stroke, Teal #006A60 and Mint #9CF2E4 as the keyboard",
+        "A small-size cut drops the back letter so the icon still reads at 16 px"
+      ]
+    }
+  ],
+  "recommendation": "Two cards: approved direction, refined into final artwork.",
+  "next_steps": [
+    "Native-reader and trademark check before the store launch",
+    "Ship the new launcher icon in the next build",
+    "Use the horizontal lockup on the Play Store listing and website"
+  ]
+}
